@@ -1,0 +1,5 @@
+JOB ROLE: Junior Java Developer
+
+MANDATORY: Java, OOP, Collections, Exception Handling, SQL
+
+OPTIONAL: Spring Boot, Git, JUnit, REST API

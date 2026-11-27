@@ -1,0 +1,20 @@
+Name: Arjun Kumar
+Role: Junior Java Developer
+
+EDUCATION:
+B.E. Computer Science
+
+TECHNICAL SKILLS:
+Java, Spring Boot, Git, JUnit, REST API.
+
+PROJECTS:
+Created a basic REST API application using
+Spring Boot.
+
+Used Git for version control and JUnit
+for testing application functionality.
+
+Has basic Java programming knowledge.
+
+Limited experience with SQL, Collections
+and Exception Handling.

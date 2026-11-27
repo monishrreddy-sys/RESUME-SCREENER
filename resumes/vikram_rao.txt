@@ -1,0 +1,16 @@
+Name: Vikram Rao
+Role: Junior Java Developer
+
+EDUCATION:
+B.Com
+
+TECHNICAL SKILLS:
+HTML, CSS, JavaScript, MS Excel.
+
+PROJECTS:
+Created a personal portfolio website using
+HTML, CSS and JavaScript.
+
+Interested in learning software development
+and backend programming.
+

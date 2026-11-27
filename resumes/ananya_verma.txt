@@ -1,0 +1,20 @@
+Name: Ananya Verma
+Role: Junior Java Developer
+
+EDUCATION:
+B.E. Information Science
+
+TECHNICAL SKILLS:
+Java, OOP, Collections, Exception Handling,
+SQL, Git, JUnit.
+
+PROJECTS:
+Developed a Library Management System using Java.
+Used Collections to manage book records and SQL
+to store student and book information.
+
+Practiced exception handling and object-oriented
+programming concepts.
+
+EXPERIENCE:
+Completed academic Java development projects.

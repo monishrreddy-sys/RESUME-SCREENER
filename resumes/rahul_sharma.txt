@@ -1,0 +1,22 @@
+Name: Rahul Sharma
+Role: Junior Java Developer
+
+EDUCATION:
+B.E. Computer Science
+
+TECHNICAL SKILLS:
+Java, Object Oriented Programming, OOP,
+Collections Framework, Exception Handling,
+SQL, MySQL, Spring Boot, Git, JUnit.
+
+PROJECTS:
+Developed a Student Management System using Java
+and MySQL. Implemented CRUD operations, exception
+handling and Java Collections.
+
+Built REST API endpoints using Spring Boot.
+
+Used Git for version control and JUnit for testing.
+
+EXPERIENCE:
+Completed a 3-month Java development internship.

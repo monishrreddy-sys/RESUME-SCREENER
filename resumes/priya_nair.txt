@@ -1,0 +1,21 @@
+Name: Priya Nair
+Role: Junior Java Developer
+
+EDUCATION:
+B.E. Computer Science
+
+TECHNICAL SKILLS:
+Java, OOP, Collections, Spring Boot,
+Git, REST API.
+
+PROJECTS:
+Created a basic web application using Java
+and Spring Boot.
+
+Implemented REST API endpoints and used Git
+for source code management.
+
+Familiar with object-oriented programming
+and Java Collections.
+
+SQL knowledge is limited.
