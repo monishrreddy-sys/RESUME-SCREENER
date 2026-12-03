@@ -109,18 +109,20 @@ public class GeminiExplanationService {
 
     private String fallbackExplanation(CandidateScore result) {
 
-        if (!result.getMissingMandatory().isEmpty()) {
-            return "The candidate matches "
-                    + result.getMatchedMandatory().size()
-                    + " mandatory skills but is missing "
-                    + String.join(", ", result.getMissingMandatory())
-                    + ". Additional matched skills include "
-                    + String.join(", ", result.getMatchedOptional()) + ".";
-        }
+    String optionalText = result.getMatchedOptional().isEmpty()
+            ? " No additional optional skills were identified."
+            : " Additional matched skills include "
+              + String.join(", ", result.getMatchedOptional()) + ".";
 
-        return "The candidate matches all mandatory skills. Additional matched "
-                + "skills include "
-                + String.join(", ", result.getMatchedOptional()) + ".";
+    if (!result.getMissingMandatory().isEmpty()) {
+        return "The candidate matches "
+                + result.getMatchedMandatory().size()
+                + " mandatory skills but is missing "
+                + String.join(", ", result.getMissingMandatory())
+                + "." + optionalText;
+    }
+
+    return "The candidate matches all mandatory skills." + optionalText;
     }
 
     private String escapeJson(String text) {
